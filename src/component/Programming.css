@@ -1,0 +1,184 @@
+/* ========== GLOBAL ========== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+section {
+  padding: 80px 8%;
+  position: relative;
+  overflow: hidden;
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+p {
+  text-align: center;
+  opacity: 0.9;
+}
+
+/* ========== HERO ========== */
+.prog-hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  position: relative;
+}
+
+.prog-hero::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: #6366f1;
+  filter: blur(150px);
+  top: -100px;
+  left: -100px;
+  opacity: 0.4;
+}
+
+.prog-hero-inner {
+  text-align: center;
+  animation: fadeUp 1s ease forwards;
+}
+
+.prog-hero h1 {
+  font-size: 48px;
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.prog-hero-btns {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ========== BUTTONS ========== */
+.btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primary {
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  color: white;
+}
+
+.primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.6);
+}
+
+.ghost {
+  border: 2px solid #6366f1;
+  color: #6366f1;
+}
+
+.ghost:hover {
+  background: #6366f1;
+  color: white;
+}
+
+.big {
+  padding: 15px 35px;
+  font-size: 18px;
+}
+
+/* ========== STATS ========== */
+.prog-stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  background: #111827;
+}
+
+.stat-box {
+  text-align: center;
+  margin: 20px;
+  animation: fadeUp 1.2s ease forwards;
+}
+
+.stat-box h2 {
+  font-size: 40px;
+  color: #22d3ee;
+}
+
+/* ========== GRID CARDS ========== */
+.prog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.prog-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: 0.4s ease;
+}
+
+.prog-card:hover {
+  transform: translateY(-10px);
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* ========== DARK SECTION ========== */
+.prog-dark {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+/* ========== FAQ ========== */
+.faq-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px auto;
+  max-width: 800px;
+  transition: 0.3s ease;
+}
+
+.faq-box:hover {
+  background: rgba(99, 102, 241, 0.1);
+  transform: scale(1.02);
+}
+
+/* ========== CTA ========== */
+.prog-cta {
+  text-align: center;
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  padding: 70px 20px;
+}
+
+.prog-cta h2 {
+  font-size: 36px;
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

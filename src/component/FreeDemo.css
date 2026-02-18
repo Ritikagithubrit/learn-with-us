@@ -1,0 +1,126 @@
+.demo-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 40px 20px;
+}
+
+.demo-box {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  color: white;
+  animation: fadeUp 1s ease;
+  margin-left: 50px;
+}
+
+.demo-box h1 {
+  margin-bottom: 10px;
+}
+
+.demo-box p {
+  margin-bottom: 30px;
+  opacity: 0.8;
+}
+
+.demo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-left:50px ;
+  width: 500px;
+
+}
+
+.demo-form input,
+.demo-form select,
+.demo-form textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background-color: white;
+  width: 250px;
+  
+}
+
+.demo-form textarea {
+  resize: none;
+  height: 80px;
+}
+
+.demo-btn {
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.demo-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 198, 255, 0.6);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .demo-box {
+    padding: 30px 20px;
+  }
+}
+/* FORCE REMOVE BLACK INPUT BACKGROUND */
+
+.demo-form input,
+.demo-form select,
+.demo-form textarea {
+  background-color: #ffffff !important;
+  color: #222 !important;
+  border: 1px solid #ccc !important;
+}
+
+.demo-form input::placeholder,
+.demo-form textarea::placeholder {
+  color: #666 !important;
+}
+.error {
+  color: red;
+  font-size: 12px;
+  text-align: left;
+}
+
+.success-popup {
+  margin-top: 20px;
+  padding: 10px;
+  background: #28a745;
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

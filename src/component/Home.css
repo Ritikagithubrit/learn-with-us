@@ -1,0 +1,467 @@
+/* ================= GLOBAL ================= */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #020617;              /* 🔥 orange / extra gap FIX */
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+/* ================= HOME CONTAINER ================= */
+.home-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  color: #e9fbfa;
+  background: #020617;
+}
+
+/* ================= VIDEO (ONLY HERO) ================= */
+.video-wrap {
+  position: absolute;               /* fixed ❌ */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;                    /* hero tak hi */
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 100vh;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  min-width: 100%;
+  min-height: 100%;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(2,6,23,0.45),
+    rgba(2,6,23,0.65)
+  );
+}
+
+/* ================= HERO ================= */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px 40px;
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 980px;
+  margin: auto;
+  background: rgba(255,255,255,0.05);
+  padding: 28px;
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+}
+
+.hero-content h1 {
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  color: rgba(235,249,248,0.92);
+  margin-bottom: 18px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, #06b6d4, #10b981);
+  color: #042027;
+}
+
+.btn.ghost {
+  background: rgba(255,255,255,0.1);
+  color: #e6fffb;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+/* ================= COURSES SECTION ================= */
+.courses-section {
+  position: relative;
+  z-index: 1;
+  background: #020617;              /* 🔥 same as body */
+  padding: 80px 20px;
+    margin-top: -150px; 
+}
+
+.courses-inner {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.courses-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.courses-header h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.courses-header p {
+  color: rgba(188,215,212,0.95);
+  font-weight: 600;
+}
+/* ================= GRID ================= */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding: 10px;
+}
+
+/* ================= CARD ================= */
+.course-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 16px 50px rgba(0,0,0,0.35);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, background 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+}
+
+.course-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 28px 80px rgba(0,0,0,0.45);
+  background: rgba(255,255,255,0.08);
+}
+
+/* ================= CARD IMAGE ================= */
+.card-top {
+  position: relative;
+  height: 180px;
+  padding: 0;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.card-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.course-card:hover .card-top img {
+  transform: scale(1.08) rotate(1deg);
+}
+
+/* Badge */
+.badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: linear-gradient(135deg, #06b6d4, #10b981);
+  color: #042027;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  z-index: 2;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* ================= CARD BODY ================= */
+.card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+.card-top {
+  position: relative;
+  width: 100%;
+  height: 200px;   /* tum apne design ke hisaab se 220px bhi kar sakti ho */
+  overflow: hidden;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.card-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* 🔥 ye important hai */
+  display: block;
+}
+.fullstack-img img {
+  object-fit: cover;
+  object-position: 10% center; 
+}
+
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  /* 3 cards per row */
+  gap: 30px;
+  margin-top: 40px;
+}
+@media (max-width: 992px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+.card-title {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: #e9fbfa;
+  letter-spacing: 0.5px;
+}
+
+.card-sub {
+  color: rgba(188,215,212,0.85);
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+/* Rating */
+.card-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #ffb400;
+  font-size: 0.9rem;
+}
+
+.card-rating span {
+  color: rgba(188,215,212,0.85);
+  margin-left: 4px;
+  font-weight: 600;
+}
+
+/* Meta */
+.card-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: rgba(188,215,212,0.85);
+  align-items: center;
+}
+
+.card-meta .dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: #06b6d4;
+  border-radius: 50%;
+}
+
+/* ================= CARD ACTIONS ================= */
+.card-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 12px;
+}
+/* ================= HOME BUTTONS ================= */
+.btn-outline,
+.btn-primary {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.btn {
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 12px;       /* smoother rounded corners */
+  padding: 12px 28px;        /* thoda bada aur elegant */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Primary Button */
+.btn.primary {
+  background: linear-gradient(135deg, #06b6d4, #ff7a59);
+  color: #042027;
+  box-shadow: 0 6px 15px rgba(6, 182, 212, 0.4);
+}
+
+.btn.primary:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(255, 122, 89, 0.5), 0 8px 15px rgba(6, 182, 212, 0.3);
+}
+
+/* Ghost / Outline Button */
+.btn.ghost {
+  border: 2px solid rgba(255,255,255,0.3);
+  color: #e9fbfa;
+  background: transparent;
+  box-shadow: inset 0 0 0 rgba(255,255,255,0.2);
+}
+
+.btn.ghost:hover {
+  background: rgba(255,255,255,0.08);
+  transform: translateY(-2px) scale(1.04);
+  border-color: #06b6d4;
+}
+
+/* ================= COURSES BUTTONS ================= */
+.btn-outline {
+  padding: 10px 18px;
+  border-radius: 14px;  /* more premium curve */
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #e9fbfa;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 18px rgba(255,255,255,0.2);
+}
+
+/* ================= CARD BUTTONS ================= */
+.btn-outline {
+  padding: 10px 18px;
+  border-radius: 2px;  /* previous 14px → 8px for subtle rounding */
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #e9fbfa;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 18px rgba(255,255,255,0.2);
+}
+
+.btn-primary {
+  padding: 12px 22px;
+  border-radius: 2px;  /* previous 16px → 10px for moderate rounding */
+  background: linear-gradient(135deg, #06b6d4, #ff7a59);
+  color: #042027;
+  font-weight: 800;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(6,182,212,0.4);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(255,122,89,0.5), 0 8px 15px rgba(6,182,212,0.3);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1100px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-top {
+    height: 160px;
+  }
+}
+/* ===== PATH SECTION ===== */
+.path-section {
+  background: #000;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.path-title {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/* GRID */
+.path-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* CARDS */
+.path-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  color: #fff;
+  transition: 0.4s ease;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.path-card:hover {
+  transform: translateY(-10px);
+  border: 1px solid #00f0ff;
+  box-shadow: 0 0 25px rgba(0, 240, 255, 0.6);
+}
+
+.path-card h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.path-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #ccc;
+}

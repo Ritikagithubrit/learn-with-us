@@ -1,0 +1,173 @@
+.btech-page {
+  background: #000;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.btech-hero {
+  padding: 100px 10%;
+  text-align: center;
+  background: linear-gradient(135deg, #000, #111);
+}
+
+.btech-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.btech-hero p {
+  font-size: 1.2rem;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.enroll-btn {
+  padding: 12px 30px;
+  background: #00f0ff;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.enroll-btn:hover {
+  box-shadow: 0 0 20px #00f0ff;
+  transform: scale(1.05);
+}
+
+/* SECTION */
+.btech-section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.btech-section h2 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+/* GRID */
+.btech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.btech-card {
+  background: #111;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+  border: 1px solid #222;
+}
+
+.btech-card:hover {
+  border: 1px solid #00f0ff;
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(0,240,255,0.5);
+}
+
+/* ROADMAP */
+.roadmap {
+  list-style: none;
+  padding: 0;
+}
+
+.roadmap li {
+  margin: 15px 0;
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+/* CAREER */
+.btech-career {
+  padding: 80px 10%;
+  text-align: center;
+  background: #111;
+}
+
+.btech-career h3 {
+  margin-top: 20px;
+  color: #00f0ff;
+}
+/* ===== PATH SECTION ===== */
+.path-section {
+  background: #000;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.path-title {
+  font-size: 2.4rem;
+  margin-bottom: 50px;
+  color: #fff;
+}
+
+/* GRID */
+.path-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* LINK CARD STYLE */
+.path-card {
+  text-decoration: none;   /* remove underline */
+  color: #fff;             /* remove blue link color */
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #222;
+  transition: all 0.4s ease;
+  display: block;
+}
+
+/* HOVER EFFECT */
+.path-card:hover {
+  transform: translateY(-8px);
+  border: 1px solid #00f0ff;
+  box-shadow: 0 0 25px rgba(0, 240, 255, 0.5);
+}
+
+.path-card h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.path-card p {
+  font-size: 0.95rem;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+/* Prevent visited link color change */
+.path-card:visited {
+  color: #fff;
+}
+.enroll-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #00f0ff;
+  color: #000;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;   /* 👈 underline remove */
+  border: none;
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.enroll-btn:hover {
+  box-shadow: 0 0 20px #00f0ff;
+  transform: scale(1.05);
+  text-decoration: none;   /* 👈 safety */
+}
+
+/* Visited state me color change na ho */
+.enroll-btn:visited {
+  color: #000;
+  text-decoration: none;
+}

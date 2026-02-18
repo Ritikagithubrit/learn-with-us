@@ -1,0 +1,250 @@
+/* ===== GLOBAL ===== */
+body {
+  background: #0f172a;
+  overflow-x: hidden;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.ds-hero,
+.ds-section,
+.ds-dark,
+.ds-cta {
+  width: 100%;
+}
+
+/* ================= HERO SECTION ================= */
+
+.ds-hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+}
+
+.ds-hero-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+/* LEFT SIDE */
+.ds-left h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0;
+  color: white;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* RIGHT SIDE */
+.ds-right {
+  max-width: 520px;
+}
+
+.ds-right p {
+  font-size: 1.15rem;
+  color: #cbd5e1;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+/* HERO BUTTONS */
+.ds-hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.primary-btn {
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  color: white;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.primary-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(99, 102, 241, 0.4);
+}
+
+.outline-btn {
+  padding: 14px 32px;
+  border-radius: 50px;
+  border: 2px solid #22d3ee;
+  color: #22d3ee;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.outline-btn:hover {
+  background: #22d3ee;
+  color: #0f172a;
+}
+
+/* ================= COMMON SECTION ================= */
+
+.ds-section {
+  padding: 90px 8%;
+  background: #0f172a;
+}
+
+.ds-section h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 60px;
+}
+
+/* ================= TOPICS GRID ================= */
+
+.ds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px;
+}
+
+.ds-card {
+  padding: 40px 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.ds-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  color: #22d3ee;
+}
+
+/* ================= DARK SECTION ================= */
+
+.ds-dark {
+  padding: 90px 8%;
+  background: #111827;
+  text-align: center;
+}
+
+.ds-dark h2 {
+  font-size: 2.4rem;
+  margin-bottom: 60px;
+}
+
+.ds-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px;
+}
+
+.feature {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* ================= ROADMAP ================= */
+
+.ds-roadmap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px;
+}
+
+.road-step {
+  padding: 40px 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.road-step span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.road-step:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* ================= CTA SECTION ================= */
+
+.ds-cta {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  color: white;
+}
+
+.ds-cta h2 {
+  font-size: 2.3rem;
+  margin-bottom: 30px;
+}
+
+.ds-btn.big {
+  padding: 16px 40px;
+  font-size: 1.05rem;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .ds-hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ds-left h1 {
+    font-size: 2.8rem;
+  }
+
+  .ds-hero-buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .ds-left h1 {
+    font-size: 2.2rem;
+  }
+
+  .ds-section h2,
+  .ds-dark h2,
+  .ds-cta h2 {
+    font-size: 1.8rem;
+  }
+}
